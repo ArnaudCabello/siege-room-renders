@@ -1,0 +1,11 @@
+work/
+out/
+__pycache__/
+*.pyc
+.venv/
+*.mov
+*.blend1
+.DS_Store
+# recordings stay out of git
+*.ts
+*.mkv
